@@ -1,5 +1,0 @@
-Swap target,Swap type,Trials,Membership audit,Proximity audit,Bound check
-bound draft (B),same-arm,59,0.0,,0.9152542372881356
-bound draft (B),cross-arm,181,0.0,,0.988950276243094
-free text (U2),same-arm,74,0.0,0.5675675675675675,
-free text (U2),cross-arm,166,0.0,0.8012048192771084,

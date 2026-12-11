@@ -1,6 +1,0 @@
-Tier,Paraphrased,Kept (equivalent),Correct (paraphrase),"Correct (original, same items)"
-A: single-parameter,30,24,0.9583333333333334,1.0
-B: multi-condition/OCMQ,30,27,0.9259259259259259,0.8518518518518519
-C: multi-display report,30,26,0.9230769230769231,0.9615384615384616
-D: adversarial,30,21,1.0,1.0
-A-C pooled,90,77,0.935064935064935,0.935064935064935
