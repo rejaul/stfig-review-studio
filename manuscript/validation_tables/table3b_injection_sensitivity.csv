@@ -1,0 +1,5 @@
+Injected error,Trials,Detected,Detection rate
+last_digit,240,179,0.7458333333333333
+sign_flip,215,185,0.8604651162790697
+relative_10pct,240,158,0.6583333333333333
+swap,231,0,0.0

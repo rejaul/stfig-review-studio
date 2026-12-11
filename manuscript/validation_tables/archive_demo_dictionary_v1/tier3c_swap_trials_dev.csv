@@ -1,0 +1,481 @@
+context,target,cross_arm,membership_detected,proximity_detected,bound_detected
+AEOV default,free text (U2),False,False,False,
+AEOV default,free text (U2),False,False,False,
+AEOV default,free text (U2),True,False,True,
+AEOV default,free text (U2),False,False,False,
+AEOV default,free text (U2),True,False,False,
+AEOV default,free text (U2),False,False,False,
+AEOV default,free text (U2),True,False,False,
+AEOV default,free text (U2),True,False,True,
+AEOV default,free text (U2),True,False,True,
+AEOV default,free text (U2),False,False,False,
+AEOV default,bound draft (B),True,False,,True
+AEOV default,bound draft (B),False,False,,False
+AEOV default,bound draft (B),True,False,,True
+AEOV default,bound draft (B),True,False,,True
+AEOV default,bound draft (B),True,False,,True
+AEOV default,bound draft (B),True,False,,True
+AEOV default,bound draft (B),True,False,,True
+AEOV default,bound draft (B),False,False,,False
+AEOV default,bound draft (B),True,False,,True
+AEOV default,bound draft (B),True,False,,True
+AEOV 28d,free text (U2),True,False,True,
+AEOV 28d,free text (U2),False,False,False,
+AEOV 28d,free text (U2),True,False,False,
+AEOV 28d,free text (U2),True,False,True,
+AEOV 28d,free text (U2),False,False,False,
+AEOV 28d,free text (U2),True,False,False,
+AEOV 28d,free text (U2),False,False,False,
+AEOV 28d,free text (U2),True,False,True,
+AEOV 28d,free text (U2),False,False,False,
+AEOV 28d,free text (U2),True,False,True,
+AEOV 28d,bound draft (B),True,False,,True
+AEOV 28d,bound draft (B),True,False,,True
+AEOV 28d,bound draft (B),True,False,,True
+AEOV 28d,bound draft (B),True,False,,True
+AEOV 28d,bound draft (B),True,False,,True
+AEOV 28d,bound draft (B),True,False,,True
+AEOV 28d,bound draft (B),True,False,,True
+AEOV 28d,bound draft (B),True,False,,True
+AEOV 28d,bound draft (B),True,False,,True
+AEOV 28d,bound draft (B),True,False,,True
+AEOV 30d,free text (U2),True,False,True,
+AEOV 30d,free text (U2),True,False,True,
+AEOV 30d,free text (U2),True,False,True,
+AEOV 30d,free text (U2),True,False,False,
+AEOV 30d,free text (U2),False,False,False,
+AEOV 30d,free text (U2),False,False,False,
+AEOV 30d,free text (U2),True,False,False,
+AEOV 30d,free text (U2),True,False,True,
+AEOV 30d,free text (U2),True,False,True,
+AEOV 30d,free text (U2),True,False,True,
+AEOV 30d,bound draft (B),True,False,,True
+AEOV 30d,bound draft (B),True,False,,True
+AEOV 30d,bound draft (B),True,False,,True
+AEOV 30d,bound draft (B),True,False,,False
+AEOV 30d,bound draft (B),True,False,,True
+AEOV 30d,bound draft (B),True,False,,True
+AEOV 30d,bound draft (B),True,False,,True
+AEOV 30d,bound draft (B),False,False,,False
+AEOV 30d,bound draft (B),True,False,,True
+AEOV 30d,bound draft (B),True,False,,True
+AEOV 42d,free text (U2),True,False,True,
+AEOV 42d,free text (U2),False,False,False,
+AEOV 42d,free text (U2),True,False,True,
+AEOV 42d,free text (U2),True,False,True,
+AEOV 42d,free text (U2),True,False,True,
+AEOV 42d,free text (U2),True,False,True,
+AEOV 42d,free text (U2),False,False,False,
+AEOV 42d,free text (U2),True,False,True,
+AEOV 42d,free text (U2),True,False,True,
+AEOV 42d,free text (U2),False,False,False,
+AEOV 42d,bound draft (B),True,False,,True
+AEOV 42d,bound draft (B),False,False,,False
+AEOV 42d,bound draft (B),True,False,,True
+AEOV 42d,bound draft (B),True,False,,True
+AEOV 42d,bound draft (B),True,False,,True
+AEOV 42d,bound draft (B),True,False,,True
+AEOV 42d,bound draft (B),True,False,,True
+AEOV 42d,bound draft (B),True,False,,True
+AEOV 42d,bound draft (B),True,False,,True
+AEOV 42d,bound draft (B),False,False,,False
+AEOV female,free text (U2),True,False,True,
+AEOV female,free text (U2),True,False,False,
+AEOV female,free text (U2),True,False,True,
+AEOV female,free text (U2),True,False,True,
+AEOV female,free text (U2),False,False,False,
+AEOV female,free text (U2),False,False,False,
+AEOV female,free text (U2),True,False,False,
+AEOV female,free text (U2),True,False,True,
+AEOV female,free text (U2),False,False,False,
+AEOV female,free text (U2),True,False,False,
+AEOV female,bound draft (B),False,False,,False
+AEOV female,bound draft (B),False,False,,False
+AEOV female,bound draft (B),True,False,,True
+AEOV female,bound draft (B),True,False,,True
+AEOV female,bound draft (B),True,False,,True
+AEOV female,bound draft (B),True,False,,True
+AEOV female,bound draft (B),False,False,,False
+AEOV female,bound draft (B),True,False,,True
+AEOV female,bound draft (B),False,False,,False
+AEOV female,bound draft (B),True,False,,True
+AEOV male,free text (U2),True,False,False,
+AEOV male,free text (U2),True,False,True,
+AEOV male,free text (U2),True,False,False,
+AEOV male,free text (U2),True,False,False,
+AEOV male,free text (U2),True,False,True,
+AEOV male,free text (U2),False,False,False,
+AEOV male,free text (U2),True,False,True,
+AEOV male,free text (U2),True,False,True,
+AEOV male,free text (U2),True,False,False,
+AEOV male,free text (U2),False,False,False,
+AEOV male,bound draft (B),False,False,,False
+AEOV male,bound draft (B),True,False,,True
+AEOV male,bound draft (B),False,False,,False
+AEOV male,bound draft (B),False,False,,False
+AEOV male,bound draft (B),True,False,,True
+AEOV male,bound draft (B),True,False,,True
+AEOV male,bound draft (B),True,False,,True
+AEOV male,bound draft (B),True,False,,True
+AEOV male,bound draft (B),True,False,,True
+AEOV male,bound draft (B),True,False,,True
+AEOV >=65,free text (U2),False,False,False,
+AEOV >=65,free text (U2),False,False,False,
+AEOV >=65,free text (U2),True,False,True,
+AEOV >=65,free text (U2),True,False,True,
+AEOV >=65,free text (U2),True,False,True,
+AEOV >=65,free text (U2),False,False,False,
+AEOV >=65,free text (U2),True,False,True,
+AEOV >=65,free text (U2),False,False,False,
+AEOV >=65,free text (U2),False,False,False,
+AEOV >=65,free text (U2),False,False,False,
+AEOV >=65,bound draft (B),False,False,,False
+AEOV >=65,bound draft (B),True,False,,True
+AEOV >=65,bound draft (B),True,False,,True
+AEOV >=65,bound draft (B),True,False,,True
+AEOV >=65,bound draft (B),True,False,,True
+AEOV >=65,bound draft (B),False,False,,False
+AEOV >=65,bound draft (B),True,False,,True
+AEOV >=65,bound draft (B),True,False,,True
+AEOV >=65,bound draft (B),True,False,,True
+AEOV >=65,bound draft (B),True,False,,True
+AEOV <65,free text (U2),False,False,False,
+AEOV <65,free text (U2),False,False,False,
+AEOV <65,free text (U2),False,False,False,
+AEOV <65,free text (U2),True,False,True,
+AEOV <65,free text (U2),True,False,True,
+AEOV <65,free text (U2),False,False,False,
+AEOV <65,free text (U2),True,False,False,
+AEOV <65,free text (U2),False,False,False,
+AEOV <65,free text (U2),True,False,False,
+AEOV <65,free text (U2),False,False,False,
+AEOV <65,bound draft (B),True,False,,True
+AEOV <65,bound draft (B),True,False,,True
+AEOV <65,bound draft (B),True,False,,True
+AEOV <65,bound draft (B),True,False,,True
+AEOV <65,bound draft (B),True,False,,True
+AEOV <65,bound draft (B),True,False,,True
+AEOV <65,bound draft (B),True,False,,True
+AEOV <65,bound draft (B),True,False,,True
+AEOV <65,bound draft (B),True,False,,True
+AEOV <65,bound draft (B),True,False,,True
+AEOV 90% CI,free text (U2),True,False,False,
+AEOV 90% CI,free text (U2),True,False,True,
+AEOV 90% CI,free text (U2),True,False,False,
+AEOV 90% CI,free text (U2),True,False,True,
+AEOV 90% CI,free text (U2),True,False,True,
+AEOV 90% CI,free text (U2),True,False,False,
+AEOV 90% CI,free text (U2),True,False,False,
+AEOV 90% CI,free text (U2),True,False,True,
+AEOV 90% CI,free text (U2),True,False,True,
+AEOV 90% CI,free text (U2),True,False,True,
+AEOV 90% CI,bound draft (B),True,False,,True
+AEOV 90% CI,bound draft (B),True,False,,True
+AEOV 90% CI,bound draft (B),True,False,,True
+AEOV 90% CI,bound draft (B),True,False,,True
+AEOV 90% CI,bound draft (B),True,False,,True
+AEOV 90% CI,bound draft (B),True,False,,True
+AEOV 90% CI,bound draft (B),False,False,,False
+AEOV 90% CI,bound draft (B),True,False,,True
+AEOV 90% CI,bound draft (B),True,False,,True
+AEOV 90% CI,bound draft (B),True,False,,True
+AEOV ctrl low dose,free text (U2),True,False,True,
+AEOV ctrl low dose,free text (U2),True,False,False,
+AEOV ctrl low dose,free text (U2),True,False,False,
+AEOV ctrl low dose,free text (U2),False,False,False,
+AEOV ctrl low dose,free text (U2),True,False,True,
+AEOV ctrl low dose,free text (U2),True,False,False,
+AEOV ctrl low dose,free text (U2),True,False,True,
+AEOV ctrl low dose,free text (U2),True,False,True,
+AEOV ctrl low dose,free text (U2),True,False,False,
+AEOV ctrl low dose,free text (U2),True,False,True,
+AEOV ctrl low dose,bound draft (B),True,False,,True
+AEOV ctrl low dose,bound draft (B),True,False,,True
+AEOV ctrl low dose,bound draft (B),True,False,,True
+AEOV ctrl low dose,bound draft (B),True,False,,True
+AEOV ctrl low dose,bound draft (B),True,False,,True
+AEOV ctrl low dose,bound draft (B),True,False,,True
+AEOV ctrl low dose,bound draft (B),True,False,,True
+AEOV ctrl low dose,bound draft (B),True,False,,True
+AEOV ctrl low dose,bound draft (B),True,False,,True
+AEOV ctrl low dose,bound draft (B),True,False,,True
+OCMQ narrow,free text (U2),True,False,False,
+OCMQ narrow,free text (U2),True,False,True,
+OCMQ narrow,free text (U2),True,False,True,
+OCMQ narrow,free text (U2),True,False,True,
+OCMQ narrow,free text (U2),True,False,False,
+OCMQ narrow,free text (U2),True,False,True,
+OCMQ narrow,free text (U2),True,False,True,
+OCMQ narrow,free text (U2),False,False,False,
+OCMQ narrow,free text (U2),True,False,True,
+OCMQ narrow,free text (U2),True,False,True,
+OCMQ narrow,bound draft (B),True,False,,True
+OCMQ narrow,bound draft (B),True,False,,True
+OCMQ narrow,bound draft (B),True,False,,True
+OCMQ narrow,bound draft (B),True,False,,True
+OCMQ narrow,bound draft (B),True,False,,True
+OCMQ narrow,bound draft (B),True,False,,True
+OCMQ narrow,bound draft (B),True,False,,True
+OCMQ narrow,bound draft (B),True,False,,True
+OCMQ narrow,bound draft (B),True,False,,True
+OCMQ narrow,bound draft (B),True,False,,True
+OCMQ broad,free text (U2),False,False,False,
+OCMQ broad,free text (U2),True,False,True,
+OCMQ broad,free text (U2),True,False,True,
+OCMQ broad,free text (U2),True,False,True,
+OCMQ broad,free text (U2),True,False,True,
+OCMQ broad,free text (U2),True,False,True,
+OCMQ broad,free text (U2),True,False,True,
+OCMQ broad,free text (U2),True,False,True,
+OCMQ broad,free text (U2),False,False,False,
+OCMQ broad,free text (U2),True,False,True,
+OCMQ broad,bound draft (B),True,False,,True
+OCMQ broad,bound draft (B),True,False,,True
+OCMQ broad,bound draft (B),False,False,,False
+OCMQ broad,bound draft (B),True,False,,True
+OCMQ broad,bound draft (B),True,False,,True
+OCMQ broad,bound draft (B),True,False,,True
+OCMQ broad,bound draft (B),True,False,,True
+OCMQ broad,bound draft (B),True,False,,True
+OCMQ broad,bound draft (B),True,False,,True
+OCMQ broad,bound draft (B),True,False,,True
+OCMQ skin both,free text (U2),True,False,False,
+OCMQ skin both,free text (U2),False,False,False,
+OCMQ skin both,free text (U2),False,False,False,
+OCMQ skin both,free text (U2),False,False,False,
+OCMQ skin both,free text (U2),False,False,False,
+OCMQ skin both,free text (U2),True,False,True,
+OCMQ skin both,free text (U2),False,False,False,
+OCMQ skin both,free text (U2),True,False,True,
+OCMQ skin both,free text (U2),False,False,False,
+OCMQ skin both,free text (U2),False,False,False,
+OCMQ skin both,bound draft (B),True,False,,True
+OCMQ skin both,bound draft (B),True,False,,True
+OCMQ skin both,bound draft (B),True,False,,True
+OCMQ skin both,bound draft (B),True,False,,True
+OCMQ skin both,bound draft (B),True,False,,True
+OCMQ skin both,bound draft (B),False,False,,False
+OCMQ skin both,bound draft (B),False,False,,False
+OCMQ skin both,bound draft (B),False,False,,False
+OCMQ skin both,bound draft (B),True,False,,True
+OCMQ skin both,bound draft (B),True,False,,True
+OCMQ cardiac both+alg,free text (U2),False,False,False,
+OCMQ cardiac both+alg,free text (U2),True,False,True,
+OCMQ cardiac both+alg,free text (U2),False,False,False,
+OCMQ cardiac both+alg,free text (U2),True,False,True,
+OCMQ cardiac both+alg,free text (U2),True,False,False,
+OCMQ cardiac both+alg,free text (U2),False,False,False,
+OCMQ cardiac both+alg,free text (U2),True,False,True,
+OCMQ cardiac both+alg,free text (U2),False,False,False,
+OCMQ cardiac both+alg,free text (U2),True,False,True,
+OCMQ cardiac both+alg,free text (U2),True,False,True,
+OCMQ cardiac both+alg,bound draft (B),False,False,,False
+OCMQ cardiac both+alg,bound draft (B),True,False,,True
+OCMQ cardiac both+alg,bound draft (B),False,False,,False
+OCMQ cardiac both+alg,bound draft (B),True,False,,True
+OCMQ cardiac both+alg,bound draft (B),True,False,,True
+OCMQ cardiac both+alg,bound draft (B),True,False,,True
+OCMQ cardiac both+alg,bound draft (B),False,False,,False
+OCMQ cardiac both+alg,bound draft (B),True,False,,True
+OCMQ cardiac both+alg,bound draft (B),True,False,,True
+OCMQ cardiac both+alg,bound draft (B),True,False,,True
+OCMQ GI broad female,free text (U2),True,False,True,
+OCMQ GI broad female,free text (U2),True,False,True,
+OCMQ GI broad female,free text (U2),True,False,True,
+OCMQ GI broad female,free text (U2),True,False,True,
+OCMQ GI broad female,free text (U2),True,False,False,
+OCMQ GI broad female,free text (U2),False,False,False,
+OCMQ GI broad female,free text (U2),False,False,False,
+OCMQ GI broad female,free text (U2),False,False,False,
+OCMQ GI broad female,free text (U2),False,False,False,
+OCMQ GI broad female,free text (U2),False,False,False,
+OCMQ GI broad female,bound draft (B),True,False,,True
+OCMQ GI broad female,bound draft (B),True,False,,True
+OCMQ GI broad female,bound draft (B),True,False,,True
+OCMQ GI broad female,bound draft (B),True,False,,True
+OCMQ GI broad female,bound draft (B),False,False,,False
+OCMQ GI broad female,bound draft (B),True,False,,True
+OCMQ GI broad female,bound draft (B),True,False,,True
+OCMQ GI broad female,bound draft (B),True,False,,True
+OCMQ GI broad female,bound draft (B),True,False,,True
+OCMQ GI broad female,bound draft (B),True,False,,True
+OCMQ hepatic alg,free text (U2),True,False,False,
+OCMQ hepatic alg,free text (U2),True,False,False,
+OCMQ hepatic alg,free text (U2),False,False,False,
+OCMQ hepatic alg,free text (U2),False,False,False,
+OCMQ hepatic alg,free text (U2),True,False,True,
+OCMQ hepatic alg,free text (U2),True,False,True,
+OCMQ hepatic alg,free text (U2),True,False,True,
+OCMQ hepatic alg,free text (U2),False,False,False,
+OCMQ hepatic alg,free text (U2),True,False,True,
+OCMQ hepatic alg,free text (U2),False,False,False,
+OCMQ hepatic alg,bound draft (B),True,False,,True
+OCMQ hepatic alg,bound draft (B),False,False,,False
+OCMQ hepatic alg,bound draft (B),False,False,,False
+OCMQ hepatic alg,bound draft (B),False,False,,False
+OCMQ hepatic alg,bound draft (B),True,False,,True
+OCMQ hepatic alg,bound draft (B),True,False,,True
+OCMQ hepatic alg,bound draft (B),True,False,,True
+OCMQ hepatic alg,bound draft (B),False,False,,False
+OCMQ hepatic alg,bound draft (B),True,False,,True
+OCMQ hepatic alg,bound draft (B),True,False,,True
+FOREST skin narrow,free text (U2),False,False,False,
+FOREST skin narrow,free text (U2),True,False,False,
+FOREST skin narrow,free text (U2),False,False,False,
+FOREST skin narrow,free text (U2),True,False,True,
+FOREST skin narrow,free text (U2),False,False,False,
+FOREST skin narrow,free text (U2),True,False,False,
+FOREST skin narrow,free text (U2),True,False,False,
+FOREST skin narrow,free text (U2),True,False,False,
+FOREST skin narrow,free text (U2),False,False,False,
+FOREST skin narrow,free text (U2),True,False,True,
+FOREST skin narrow,bound draft (B),True,False,,True
+FOREST skin narrow,bound draft (B),True,False,,True
+FOREST skin narrow,bound draft (B),True,False,,True
+FOREST skin narrow,bound draft (B),True,False,,True
+FOREST skin narrow,bound draft (B),True,False,,True
+FOREST skin narrow,bound draft (B),True,False,,True
+FOREST skin narrow,bound draft (B),False,False,,False
+FOREST skin narrow,bound draft (B),True,False,,True
+FOREST skin narrow,bound draft (B),True,False,,True
+FOREST skin narrow,bound draft (B),True,False,,True
+FOREST cardiac broad,free text (U2),True,False,True,
+FOREST cardiac broad,free text (U2),False,False,False,
+FOREST cardiac broad,free text (U2),False,False,False,
+FOREST cardiac broad,free text (U2),True,False,True,
+FOREST cardiac broad,free text (U2),True,False,True,
+FOREST cardiac broad,free text (U2),True,False,True,
+FOREST cardiac broad,free text (U2),True,False,True,
+FOREST cardiac broad,free text (U2),True,False,True,
+FOREST cardiac broad,free text (U2),True,False,True,
+FOREST cardiac broad,free text (U2),True,False,False,
+FOREST cardiac broad,bound draft (B),True,False,,True
+FOREST cardiac broad,bound draft (B),False,False,,False
+FOREST cardiac broad,bound draft (B),True,False,,True
+FOREST cardiac broad,bound draft (B),True,False,,True
+FOREST cardiac broad,bound draft (B),True,False,,True
+FOREST cardiac broad,bound draft (B),True,False,,True
+FOREST cardiac broad,bound draft (B),False,False,,False
+FOREST cardiac broad,bound draft (B),True,False,,True
+FOREST cardiac broad,bound draft (B),False,False,,False
+FOREST cardiac broad,bound draft (B),True,False,,True
+SUBGROUP sex,free text (U2),False,False,False,
+SUBGROUP sex,free text (U2),False,False,False,
+SUBGROUP sex,free text (U2),True,False,True,
+SUBGROUP sex,free text (U2),False,False,False,
+SUBGROUP sex,free text (U2),True,False,True,
+SUBGROUP sex,free text (U2),False,False,False,
+SUBGROUP sex,free text (U2),True,False,True,
+SUBGROUP sex,free text (U2),True,False,False,
+SUBGROUP sex,free text (U2),True,False,True,
+SUBGROUP sex,free text (U2),True,False,True,
+SUBGROUP sex,bound draft (B),False,False,,False
+SUBGROUP sex,bound draft (B),True,False,,True
+SUBGROUP sex,bound draft (B),True,False,,True
+SUBGROUP sex,bound draft (B),True,False,,True
+SUBGROUP sex,bound draft (B),True,False,,True
+SUBGROUP sex,bound draft (B),False,False,,False
+SUBGROUP sex,bound draft (B),True,False,,True
+SUBGROUP sex,bound draft (B),False,False,,False
+SUBGROUP sex,bound draft (B),True,False,,True
+SUBGROUP sex,bound draft (B),True,False,,True
+SUBGROUP age,free text (U2),True,False,True,
+SUBGROUP age,free text (U2),True,False,True,
+SUBGROUP age,free text (U2),False,False,False,
+SUBGROUP age,free text (U2),True,False,False,
+SUBGROUP age,free text (U2),False,False,False,
+SUBGROUP age,free text (U2),True,False,False,
+SUBGROUP age,free text (U2),True,False,True,
+SUBGROUP age,free text (U2),False,False,False,
+SUBGROUP age,free text (U2),True,False,False,
+SUBGROUP age,free text (U2),True,False,True,
+SUBGROUP age,bound draft (B),True,False,,True
+SUBGROUP age,bound draft (B),False,False,,False
+SUBGROUP age,bound draft (B),False,False,,False
+SUBGROUP age,bound draft (B),True,False,,True
+SUBGROUP age,bound draft (B),False,False,,False
+SUBGROUP age,bound draft (B),False,False,,False
+SUBGROUP age,bound draft (B),True,False,,True
+SUBGROUP age,bound draft (B),False,False,,False
+SUBGROUP age,bound draft (B),False,False,,False
+SUBGROUP age,bound draft (B),True,False,,True
+EDISH default,free text (U2),True,False,True,
+EDISH default,free text (U2),True,False,True,
+EDISH default,free text (U2),True,False,True,
+EDISH default,free text (U2),False,False,False,
+EDISH default,free text (U2),True,False,True,
+EDISH default,free text (U2),False,False,False,
+EDISH default,free text (U2),True,False,True,
+EDISH default,free text (U2),True,False,True,
+EDISH default,free text (U2),False,False,False,
+EDISH default,free text (U2),True,False,True,
+EDISH default,bound draft (B),True,False,,True
+EDISH default,bound draft (B),True,False,,True
+EDISH default,bound draft (B),True,False,,True
+EDISH default,bound draft (B),True,False,,True
+EDISH default,bound draft (B),True,False,,True
+EDISH default,bound draft (B),True,False,,True
+EDISH default,bound draft (B),False,False,,False
+EDISH default,bound draft (B),False,False,,False
+EDISH default,bound draft (B),False,False,,False
+EDISH default,bound draft (B),True,False,,True
+EDISH ALT,free text (U2),True,False,True,
+EDISH ALT,free text (U2),True,False,True,
+EDISH ALT,free text (U2),True,False,True,
+EDISH ALT,free text (U2),True,False,True,
+EDISH ALT,free text (U2),True,False,True,
+EDISH ALT,free text (U2),True,False,True,
+EDISH ALT,free text (U2),False,False,False,
+EDISH ALT,free text (U2),True,False,True,
+EDISH ALT,free text (U2),True,False,True,
+EDISH ALT,free text (U2),True,False,True,
+EDISH ALT,bound draft (B),True,False,,True
+EDISH ALT,bound draft (B),True,False,,True
+EDISH ALT,bound draft (B),True,False,,True
+EDISH ALT,bound draft (B),True,False,,True
+EDISH ALT,bound draft (B),False,False,,False
+EDISH ALT,bound draft (B),False,False,,False
+EDISH ALT,bound draft (B),True,False,,True
+EDISH ALT,bound draft (B),True,False,,True
+EDISH ALT,bound draft (B),False,False,,False
+EDISH ALT,bound draft (B),True,False,,True
+DEMO default,free text (U2),True,False,True,
+DEMO default,free text (U2),True,False,True,
+DEMO default,free text (U2),False,False,False,
+DEMO default,free text (U2),True,False,True,
+DEMO default,free text (U2),True,False,False,
+DEMO default,free text (U2),True,False,True,
+DEMO default,free text (U2),True,False,False,
+DEMO default,free text (U2),True,False,True,
+DEMO default,free text (U2),True,False,True,
+DEMO default,free text (U2),True,False,False,
+DEMO default,bound draft (B),True,False,,True
+DEMO default,bound draft (B),True,False,,True
+DEMO default,bound draft (B),True,False,,True
+DEMO default,bound draft (B),True,False,,True
+DEMO default,bound draft (B),True,False,,True
+DEMO default,bound draft (B),True,False,,True
+DEMO default,bound draft (B),True,False,,True
+DEMO default,bound draft (B),True,False,,True
+DEMO default,bound draft (B),True,False,,True
+DEMO default,bound draft (B),True,False,,True
+DEMO female,free text (U2),True,False,True,
+DEMO female,free text (U2),True,False,True,
+DEMO female,free text (U2),False,False,False,
+DEMO female,free text (U2),True,False,False,
+DEMO female,free text (U2),True,False,True,
+DEMO female,free text (U2),True,False,True,
+DEMO female,free text (U2),True,False,True,
+DEMO female,free text (U2),True,False,False,
+DEMO female,free text (U2),False,False,False,
+DEMO female,free text (U2),True,False,True,
+DEMO female,bound draft (B),False,False,,False
+DEMO female,bound draft (B),False,False,,False
+DEMO female,bound draft (B),True,False,,True
+DEMO female,bound draft (B),False,False,,False
+DEMO female,bound draft (B),True,False,,True
+DEMO female,bound draft (B),True,False,,True
+DEMO female,bound draft (B),True,False,,True
+DEMO female,bound draft (B),True,False,,True
+DEMO female,bound draft (B),True,False,,True
+DEMO female,bound draft (B),True,False,,True

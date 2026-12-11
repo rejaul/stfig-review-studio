@@ -1,0 +1,67 @@
+{
+  "metadata": {
+    "version": "4.1-DEMO",
+    "source": "DEMONSTRATION dictionary built for CDISC Pilot 01 preferred terms. NOT the FDA OCMQ v4.1 term list. Query names follow OCMQ naming where plausible, but PT membership was assigned by the software authors for testing only. Replace with the official FDA workbook (data/ocmq_dictionary/fda_ocmq_v4_1.xlsx) for any regulatory use.",
+    "broad_includes_narrow": true
+  },
+  "terms": [
+    {"ocmq_name": "Pruritus", "category": "Narrow", "pt": "PRURITUS"},
+    {"ocmq_name": "Pruritus", "category": "Narrow", "pt": "PRURITUS GENERALISED"},
+    {"ocmq_name": "Pruritus", "category": "Narrow", "pt": "APPLICATION SITE PRURITUS"},
+    {"ocmq_name": "Pruritus", "category": "Broad", "pt": "RASH PRURITIC"},
+    {"ocmq_name": "Pruritus", "category": "Broad", "pt": "SKIN IRRITATION"},
+    {"ocmq_name": "Pruritus", "category": "Broad", "pt": "EXCORIATION"},
+
+    {"ocmq_name": "Rash", "category": "Narrow", "pt": "RASH"},
+    {"ocmq_name": "Rash", "category": "Narrow", "pt": "RASH PRURITIC"},
+    {"ocmq_name": "Rash", "category": "Narrow", "pt": "URTICARIA"},
+    {"ocmq_name": "Rash", "category": "Broad", "pt": "ERYTHEMA"},
+    {"ocmq_name": "Rash", "category": "Broad", "pt": "BLISTER"},
+    {"ocmq_name": "Rash", "category": "Broad", "pt": "SKIN IRRITATION"},
+
+    {"ocmq_name": "Application Site Reaction", "category": "Narrow", "pt": "APPLICATION SITE ERYTHEMA"},
+    {"ocmq_name": "Application Site Reaction", "category": "Narrow", "pt": "APPLICATION SITE IRRITATION"},
+    {"ocmq_name": "Application Site Reaction", "category": "Narrow", "pt": "APPLICATION SITE DERMATITIS"},
+    {"ocmq_name": "Application Site Reaction", "category": "Narrow", "pt": "APPLICATION SITE VESICLES"},
+    {"ocmq_name": "Application Site Reaction", "category": "Narrow", "pt": "APPLICATION SITE PRURITUS"},
+    {"ocmq_name": "Application Site Reaction", "category": "Broad", "pt": "ERYTHEMA"},
+    {"ocmq_name": "Application Site Reaction", "category": "Broad", "pt": "SKIN IRRITATION"},
+
+    {"ocmq_name": "Bradyarrhythmia", "category": "Narrow", "pt": "SINUS BRADYCARDIA"},
+    {"ocmq_name": "Bradyarrhythmia", "category": "Narrow", "pt": "ATRIOVENTRICULAR BLOCK SECOND DEGREE"},
+    {"ocmq_name": "Bradyarrhythmia", "category": "Narrow", "pt": "BRADYCARDIA"},
+    {"ocmq_name": "Bradyarrhythmia", "category": "Broad", "pt": "SYNCOPE"},
+    {"ocmq_name": "Bradyarrhythmia", "category": "Broad", "pt": "DIZZINESS"},
+
+    {"ocmq_name": "Myocardial Infarction", "category": "Narrow", "pt": "MYOCARDIAL INFARCTION"},
+    {"ocmq_name": "Myocardial Infarction", "category": "Broad", "pt": "ELECTROCARDIOGRAM ST SEGMENT DEPRESSION"},
+    {"ocmq_name": "Myocardial Infarction", "category": "Broad", "pt": "ELECTROCARDIOGRAM T WAVE INVERSION"},
+
+    {"ocmq_name": "Syncope", "category": "Narrow", "pt": "SYNCOPE"},
+    {"ocmq_name": "Syncope", "category": "Broad", "pt": "DIZZINESS"},
+    {"ocmq_name": "Syncope", "category": "Broad", "pt": "HYPOTENSION"},
+
+    {"ocmq_name": "Abdominal Pain", "category": "Narrow", "pt": "ABDOMINAL PAIN"},
+    {"ocmq_name": "Abdominal Pain", "category": "Narrow", "pt": "ABDOMINAL DISCOMFORT"},
+    {"ocmq_name": "Abdominal Pain", "category": "Broad", "pt": "DYSPEPSIA"},
+
+    {"ocmq_name": "Nausea and Vomiting", "category": "Narrow", "pt": "NAUSEA"},
+    {"ocmq_name": "Nausea and Vomiting", "category": "Narrow", "pt": "VOMITING"},
+    {"ocmq_name": "Nausea and Vomiting", "category": "Broad", "pt": "SALIVARY HYPERSECRETION"},
+
+    {"ocmq_name": "Headache", "category": "Narrow", "pt": "HEADACHE"},
+
+    {"ocmq_name": "Hepatic Injury", "category": "Narrow", "pt": "ALANINE AMINOTRANSFERASE INCREASED"},
+    {"ocmq_name": "Hepatic Injury", "category": "Narrow", "pt": "ASPARTATE AMINOTRANSFERASE INCREASED"},
+    {"ocmq_name": "Hepatic Injury", "category": "Narrow", "pt": "HEPATIC ENZYME INCREASED"},
+    {"ocmq_name": "Hepatic Injury", "category": "Broad", "pt": "GAMMA-GLUTAMYLTRANSFERASE INCREASED"},
+    {"ocmq_name": "Hepatic Injury", "category": "Broad", "pt": "BLOOD BILIRUBIN INCREASED"}
+  ],
+  "algorithms": [
+    {"ocmq_name": "Hepatic Injury", "narrow_any": true, "min_broad_terms": 2,
+     "lab_criteria": [{"paramcd": "ALT", "xuln_ge": 3.0}, {"paramcd": "AST", "xuln_ge": 3.0}],
+     "description": "DEMO algorithm: any narrow PT, or >=2 distinct broad-only PTs, or peak post-baseline ALT or AST >= 3 x ULN."},
+    {"ocmq_name": "Bradyarrhythmia", "narrow_any": true, "min_broad_terms": 2, "lab_criteria": [],
+     "description": "DEMO algorithm: any narrow PT, or >=2 distinct broad-only PTs (syncope + dizziness)."}
+  ]
+}

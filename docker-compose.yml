@@ -1,0 +1,13 @@
+services:
+  api:
+    build: .
+    command: uvicorn stfig_studio.api.main:app --host 0.0.0.0 --port 8000
+    ports:
+      - "8000:8000"
+  studio:
+    build: .
+    command: streamlit run src/stfig_studio/ui/studio_app.py --server.port 8501 --server.address 0.0.0.0
+    ports:
+      - "8501:8501"
+    depends_on:
+      - api

@@ -1,0 +1,4 @@
+Pipeline,Narratives,Numbers audited,Unmatched numbers,Numeric drift rate,Narratives with any drift
+"U1: unconstrained LLM, raw counts (computes %/RD/CI itself)",24,1425,340,0.23859649122807017,1.0
+"U2: LLM with ARD fact sheet, no audit",24,1254,0,0.0,0.0
+G: ARD fact sheet + narrative_guard audit/repair/fallback,24,1254,0,0.0,0.0

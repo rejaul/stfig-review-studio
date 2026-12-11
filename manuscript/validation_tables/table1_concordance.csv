@@ -1,0 +1,7 @@
+Display,Configurations,ARD statistics compared,Python-only keys,R-only keys,Count statistics exact,Max |delta| (non-count),Pass
+(6) Subgroup Safety Summary,1,198,0,0,84/84,5.349455947656345e-11,True
+(1) Demographics & Disposition,1,164,0,0,92/92,4.263256414560601e-14,True
+(2) Overview of TEAEs (TRTEMFL; 28/30/42-day windows; filtered cohort),5,525,0,0,195/195,6.34302471658188e-11,True
+(3) OCMQ Narrow/Broad/Algorithmic Table,1,3150,0,0,1260/1260,8.218421082561989e-11,True
+(4) Risk-Difference Forest Plot (MN 95% CI),1,3150,0,0,1260/1260,8.218421082561989e-11,True
+(5) eDISH / Hy's Law Quadrants,1,39,0,0,27/27,2.220446049250313e-16,True

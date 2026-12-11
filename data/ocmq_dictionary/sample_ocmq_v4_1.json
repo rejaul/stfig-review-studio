@@ -1,0 +1,32 @@
+[
+  {
+    "ocmq_name": "Abdominal Pain",
+    "category": "Narrow",
+    "pt": "ABDOMINAL DISCOMFORT",
+    "version": "4.1"
+  },
+  {
+    "ocmq_name": "Abdominal Pain",
+    "category": "Narrow",
+    "pt": "ABDOMINAL PAIN",
+    "version": "4.1"
+  },
+  {
+    "ocmq_name": "Abdominal Pain",
+    "category": "Broad",
+    "pt": "NAUSEA",
+    "version": "4.1"
+  },
+  {
+    "ocmq_name": "Hepatic Injury",
+    "category": "Narrow",
+    "pt": "ALANINE AMINOTRANSFERASE INCREASED",
+    "version": "4.1"
+  },
+  {
+    "ocmq_name": "Headache",
+    "category": "Narrow",
+    "pt": "HEADACHE",
+    "version": "4.1"
+  }
+]

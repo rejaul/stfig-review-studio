@@ -1,0 +1,19 @@
+{
+  "model": "claude-sonnet-5|instructions-in-user-turn",
+  "n_contexts": 24,
+  "U1_drift_rate": 0.23859649122807017,
+  "U2_drift_rate": 0.0,
+  "G_drift_rate": 0.0,
+  "U1_narratives_with_drift": 1.0,
+  "U2_narratives_with_drift": 0.0,
+  "G_fallback_rate": 0.0,
+  "G_mean_attempts": 1.0,
+  "G_repaired_by_llm": 0,
+  "injection": {
+    "last_digit": 0.7291666666666666,
+    "sign_flip": 0.9392523364485982,
+    "relative_10pct": 0.6666666666666666,
+    "swap": 0.0
+  },
+  "gate_pass": true
+}

@@ -1,0 +1,6 @@
+OCMQ dictionary: FDA OCMQ v4.1
+R 4.5.3
+cards 0.9.0
+ratesci 1.1.1
+dplyr 1.2.1
+pharmaverseadam 1.4.0

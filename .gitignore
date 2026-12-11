@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.db
+*.sqlite3
+data/raw/*
+!data/raw/.gitkeep
+data/drugsatfda_pdfs/*
+!data/drugsatfda_pdfs/.gitkeep
+.env
+.DS_Store
+dist/
+build/
+*.egg-info/
+# FDA OCMQ workbook (MedDRA terms; user-supplied)
+data/ocmq_dictionary/fda_ocmq_*.xlsx
+# review-session store (local audit history)
+data/stfig_sessions.sqlite*

@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "stfig-review-studio"
+abstract: >-
+  Executable FDA Standard Safety Tables and Figures Integrated Guide (STF-IG) and
+  OCMQ v4.1 safety reporting studio with guardrailed generative AI: GenAI may only
+  propose validated ARS specifications or cite ARD facts by ID; every statistic is
+  produced by a deterministic engine and fingerprinted.
+type: software
+authors:
+  - family-names: "Karim"
+    given-names: "Rejaul"
+    affiliation: "Independent Researcher"
+    email: "karimrej@msu.edu"
+version: "0.2.0"
+license: MIT
+keywords:
+  - FDA
+  - STF-IG
+  - OCMQ
+  - CDISC ARS
+  - analysis results data
+  - safety review
+  - large language models
+# date-released: "YYYY-MM-DD"
+# doi: "10.5281/zenodo.XXXXXXX"
+repository-code: "https://github.com/rejaul/stfig-review-studio"
+url: "https://github.com/rejaul/stfig-review-studio"

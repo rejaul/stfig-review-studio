@@ -1,0 +1,5 @@
+bound_narrative.py sha256 at freeze (after 3 development iterations on the 24 Tier-3 contexts; before held-out evaluation): 61e4be05854975833996bdf687fb257584beb4b78e1b18712126a46998a11dca
+UTC 2026-12-10T22:53:15.861251Z
+
+Category-binding version (v4.1 contexts) frozen before held-out evaluation: bound_narrative.py sha256 2aa39f64b4f4c23c7636d4d3786d53189b06a7bff565e6f29aa59b573b53f000
+UTC 2026-12-11T00:30:29.524886Z
